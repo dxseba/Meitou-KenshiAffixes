@@ -21,6 +21,7 @@ public sealed class KenshiAffixesMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         context.AddSettings(Settings);
         var profiles = Profiles.Load(context);
         Texts = profiles.Texts;

@@ -51,6 +51,6 @@ sealed partial class AffixSystem(
         if (!table.TryResolveNext(id, out int slot) || table.Cold(slot) is not { } cold) return;
 
         var lines = Wearing.Equipment(cold.Inventory).Where(i => AffixTag.Rolled(i.ModTag)).Select(Line).ToList();
-        world.Post(lines.Count == 0 ? $"{cold.Name} wears no gear with affixes." : $"{cold.Name}: " + string.Join("; ", lines));
+        world.Post(lines.Count == 0 ? (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{cold.Name}: нет снаряжения с модификаторами." : $"{cold.Name} wears no gear with affixes.") : $"{cold.Name}: " + string.Join("; ", lines));
     }
 }

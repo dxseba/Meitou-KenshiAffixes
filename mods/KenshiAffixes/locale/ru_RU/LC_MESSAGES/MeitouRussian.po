@@ -1,0 +1,154 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Cut damage"
+msgstr "Режущий урон"
+
+msgid "Blunt damage"
+msgstr "Дробящий урон"
+
+msgid "Bleed multiplier"
+msgstr "Множитель кровотечения"
+
+msgid "Melee attack"
+msgstr "Атака в ближнем бою"
+
+msgid "Melee defence"
+msgstr "Защита в ближнем бою"
+
+msgid "Athletics multiplier"
+msgstr "Множитель атлетики"
+
+msgid "Stealth multiplier"
+msgstr "Множитель скрытности"
+
+msgid "Dexterity multiplier"
+msgstr "Множитель ловкости"
+
+msgid "Remaining cut resistance"
+msgstr "Сохраняющаяся резистентность"
+
+msgid "Remaining blunt resistance"
+msgstr "Сохраняющееся тупое сопротивление"
+
+msgid "Melee damage restores stun only (no cut healing, total cap 10%)"
+msgstr "Урон в ближнем бою восстанавливает только оглушение, не лечит порезы (общий предел 10%)"
+
+msgid "Melee critical chance (base 0%, total cap 50%)"
+msgstr "Критический шанс Мели (база 0%, общая кэп 50%)"
+
+msgid "Melee critical damage bonus (base x1.5, total cap x2)"
+msgstr "Бонус критического урона в ближнем бою (базовый x1.5, максимум x2)"
+
+msgid "Dodge bonus (stacks across worn armour)"
+msgstr "Dodge Bonus (складки поверх изношенной брони)"
+
+msgid "Martial arts bonus (stacks across worn armour)"
+msgstr "Бонус боевых искусств (складки через изношенную броню)"
+
+msgid "Enable Kenshi Affixes"
+msgstr "Включите аффиксы Кенши"
+
+msgid "Roll and apply affixes on weapons and armour."
+msgstr "Переворачивайте и наносите аффиксы на оружие и броню."
+
+msgid "NPC gear"
+msgstr "NPC передача"
+
+msgid "Roll affixes on the gear NPCs wear (AutoNPC)."
+msgstr "Ролл-аффиксы на шестернях NPCs wear (AutoNPC)."
+
+msgid "Shop stock"
+msgstr "Магазинный запас"
+
+msgid "Roll affixes on the gear shops sell (AutoShops)."
+msgstr "Ролл-аффиксы в магазинах снаряжения продаются (AutoShops)."
+
+msgid "Container loot"
+msgstr "Контейнерная добыча"
+
+msgid "Roll affixes on new loot in containers, at the site's level (AutoContainers)."
+msgstr "Прокатные аффиксы на новую добычу в контейнерах, на уровне площадки (Автоконтейнеры)."
+
+msgid "Improve loot quality"
+msgstr "Улучшить качество добычи"
+
+msgid "Stronger sites may lift new container weapons and armour to a better grade (ImproveNewLootQuality)."
+msgstr "Более сильные площадки могут поднять новое контейнерное оружие и броню на более высокий уровень (ImproveNewLootQuality)."
+
+msgid "Crafted gear"
+msgstr "Ремесленная передача"
+
+msgid "Roll affixes on gear your characters craft, from their smithing skill (AutoCrafting)."
+msgstr "Переворачивайте аффиксы на снаряжение ваших персонажей, от их кузнечного мастерства (AutoCrafting)."
+
+msgid "Affix prices"
+msgstr "Цены на аффикс"
+
+msgid "Affixed gear is worth more (AffixPrices)."
+msgstr "Прикрепленное оборудование стоит дороже (AffixPrices)."
+
+msgid "Value % per affix"
+msgstr "Значение % на аффикс"
+
+msgid "Price premium per affix at item level 0 (ValueBasePercentPerAffix)."
+msgstr "Премия за проставление на уровне 0 (ValueBasePercentPerAffix)."
+
+msgid "Value % per affix at iLvl 100"
+msgstr "Ценность % на аффикс в iLvl 100"
+
+msgid "Premium per affix added up to item level 100 (ValueLevelPercentPerAffix)."
+msgstr "Премиум на один аффикс добавлялся до уровня 100 (ValueLevelPercentPerAffix)."
+
+msgid "Shop base level"
+msgstr "Базовый уровень магазина"
+
+msgid "Item level of the lowest quality band's shop stock (ShopBaseLevel)."
+msgstr "Уровень товаров в магазине самого низкого качества (ShopBaseLevel)."
+
+msgid "Shop level per band"
+msgstr "Уровень магазина в группе"
+
+msgid "Item levels added per quality band (ShopLevelPerBand)."
+msgstr "Уровни элементов, добавленные в качественную группу (ShopLevelPerBand)."
+
+msgid "Chinese names"
+msgstr "Китайские имена"
+
+msgid "Show the original's bilingual texts (Chinese / English), read from the installed original; off: English only."
+msgstr "Покажите двуязычные тексты оригинала (китайский / английский), прочитайте из установленного оригинала; выключите: только английский."
+
+msgid "Test roll"
+msgstr "Испытательный рулон"
+
+msgid "TestButton: a character menu row rolls its equipped gear once, at least at the test level (development)."
+msgstr "Кнопка TestButton: строка меню персонажа переворачивает свое снаряженное снаряжение один раз, по крайней мере, на уровне тестирования (разработка)."
+
+msgid "Test level"
+msgstr "Уровень испытаний"
+
+msgid "TestMinimumLevel: the lowest source level of a test roll."
+msgstr "TestMinimumLevel: самый низкий уровень исходного материала тест-ролла."
+
+msgid "Combat log"
+msgstr "Боевой журнал"
+
+msgid "CombatLog: one mod log line per melee hit with a critical or leech affix (at most 10,000)."
+msgstr "CombatLog: запись в журнал при каждом ударе с критическим эффектом или вампиризмом (до 10,000 записей)."
+
+msgid "Show affixes"
+msgstr "Показать аффиксы"
+
+msgid "Roll selected gear (once)"
+msgstr "Выбранная шестерня (один раз)"
+
+msgid "Affixes "
+msgstr "аффиксы "
+
+msgid "No affixes (rolled once)"
+msgstr "Никаких аффиксов (завершено один раз)"
+
+msgid "Affix value +"
+msgstr "Значение аффикса +"
